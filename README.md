@@ -1,12 +1,31 @@
-# Goldfish Note
+<p align="center">
+  <img src="assets/goldfish.png" alt="Goldfish Note icon" width="128" height="128">
+</p>
 
-**Capture, record and mark up your screen.** A Windows app by [Bluewind Solution Co., Ltd.](https://www.bluewindsolution.com/)
+<h1 align="center">Goldfish Note</h1>
+
+<p align="center">
+  <b>Capture, record and mark up your screen.</b><br>
+  A Windows app by <a href="https://www.bluewindsolution.com/">Bluewind Solution Co., Ltd.</a>
+</p>
+
+<h2 align="center">
+  <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases/download/v1.0.1/GoldfishNote-Setup-1.0.1.exe">&#11015; Download for Windows &mdash; v1.0.1</a>
+</h2>
+
+<p align="center">
+  <code>GoldfishNote-Setup-1.0.1.exe</code> &middot; 103.5 MB &middot; Windows 10 / 11, 64-bit<br>
+  SHA-256: <code>3375cbafbeb6555d42d72c94f6a501f7cb9089127a9587598fdacef4c2ee2d08</code><br>
+  <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases">Release notes and older versions</a>
+</p>
+
+---
 
 Goldfish Note takes screenshots, records screen video with sound, and gives you a note where you can draw, write and arrange pictures. Everything stays on your own PC.
 
 ## Download
 
-Get the installer from the **[latest release](https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases/latest)**: `GoldfishNote-Setup-<version>.exe`.
+Click the **Download for Windows** link at the top of this page to get the current installer, `GoldfishNote-Setup-<version>.exe`, right away. Release notes and older versions are on the **[Releases page](https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases)**.
 
 This repository only holds the installer files. It does not contain the source code.
 
