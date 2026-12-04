@@ -21,6 +21,18 @@
 </p>
 <!-- download:end -->
 
+<!-- download-mac:start (written by GoldfishNoteMac/scripts/publish-release.sh, do not edit by hand) -->
+<h2 align="center">
+  <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases/download/v1.0.1/GoldfishNote-macOS-1.0.1.dmg">&#11015; Download for macOS &mdash; v1.0.1</a>
+</h2>
+
+<p align="center">
+  <code>GoldfishNote-macOS-1.0.1.dmg</code> &middot; 2.1 MB &middot; macOS 15 or newer, Intel and Apple silicon<br>
+  SHA-256: <code>02ac22e78da8f48223bd1c29be02093ca70fe0847b1f6e7659685248b2f48634</code><br>
+  Signed and notarized by Apple.
+</p>
+<!-- download-mac:end -->
+
 ---
 
 Goldfish Note takes screenshots, records screen video with sound, and gives you a note where you can draw, write and arrange pictures. Everything stays on your own PC.
