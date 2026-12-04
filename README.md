@@ -9,6 +9,7 @@
   A Windows app by <a href="https://www.bluewindsolution.com/">Bluewind Solution Co., Ltd.</a>
 </p>
 
+<!-- download:start -->
 <h2 align="center">
   <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases/download/v1.0.1/GoldfishNote-Setup-1.0.1.exe">&#11015; Download for Windows &mdash; v1.0.1</a>
 </h2>
@@ -18,6 +19,7 @@
   SHA-256: <code>3375cbafbeb6555d42d72c94f6a501f7cb9089127a9587598fdacef4c2ee2d08</code><br>
   <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases">Release notes and older versions</a>
 </p>
+<!-- download:end -->
 
 ---
 
