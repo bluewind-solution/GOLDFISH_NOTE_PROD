@@ -9,7 +9,7 @@
   A Windows app by <a href="https://www.bluewindsolution.com/">Bluewind Solution Co., Ltd.</a>
 </p>
 
-<!-- download:start -->
+<!-- download:start (written by installer\publish-release.ps1, do not edit by hand) -->
 <h2 align="center">
   <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases/download/v1.0.1/GoldfishNote-Setup-1.0.1.exe">&#11015; Download for Windows &mdash; v1.0.1</a>
 </h2>
