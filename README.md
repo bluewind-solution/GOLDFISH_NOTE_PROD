@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Capture, record and mark up your screen.</b><br>
-  A Windows app by <a href="https://www.bluewindsolution.com/">Bluewind Solution Co., Ltd.</a>
+  A Windows and macOS app by <a href="https://www.bluewindsolution.com/">Bluewind Solution Co., Ltd.</a>
 </p>
 
 <!-- download:start (written by installer\publish-release.ps1, do not edit by hand) -->
@@ -35,22 +35,33 @@
 
 ---
 
-Goldfish Note takes screenshots, records screen video with sound, and gives you a note where you can draw, write and arrange pictures. Everything stays on your own PC.
+Goldfish Note takes screenshots, records screen video with sound, and gives you a note where you can draw, write and arrange pictures. Everything stays on your own computer.
 
 ## Download
 
-Click the **Download for Windows** link at the top of this page to get the current installer, `GoldfishNote-Setup-<version>.exe`, right away. Release notes and older versions are on the **[Releases page](https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases)**.
+Click the **Download for Windows** or **Download for macOS** link at the top of this page to get the current installer right away: `GoldfishNote-Setup-<version>.exe` for Windows, `GoldfishNote-macOS-<version>.dmg` for macOS. Release notes and older versions are on the **[Releases page](https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases)**.
 
 This repository only holds the installer files. It does not contain the source code.
 
 ## Requirements
+
+### Windows
 
 - Windows 10 or Windows 11, 64-bit
 - About 400 MB of free disk space
 - Nothing else to install: the .NET runtime and the video recorder are included
 - A microphone is optional (only for recording your voice)
 
+### macOS
+
+- macOS 15 (Sequoia) or newer, on an Intel Mac or an Apple silicon Mac
+- About 50 MB of free disk space
+- Nothing else to install
+- A microphone is optional (only for recording your voice)
+
 ## Install
+
+### Windows
 
 1. Download `GoldfishNote-Setup-<version>.exe` from the release page and run it.
 2. Choose who can use it:
@@ -59,6 +70,14 @@ This repository only holds the installer files. It does not contain the source c
 3. Tick "Desktop shortcut" if you want one, then finish. A Start menu entry is always created.
 
 To remove it, use Windows Settings, Apps, "Goldfish Note", Uninstall.
+
+### macOS
+
+1. Download `GoldfishNote-macOS-<version>.dmg` from the release page and open it.
+2. Drag **Goldfish Note** onto the **Applications** folder, then open it from Applications.
+3. The first time you capture the screen, macOS asks for permission. Open **System Settings, Privacy & Security, Screen & System Audio Recording**, turn on **Goldfish Note**, then quit Goldfish Note and open it again. For voice recording, also allow the **Microphone** when macOS asks.
+
+The app is signed by Bluewind Solution and notarized by Apple, so it opens with a normal double-click. To remove it, drag Goldfish Note from Applications to the Trash.
 
 ## What it does
 
@@ -95,6 +114,7 @@ Tools (press the letter to switch):
 | T | Text | Click the note and type. Double-click a text to edit it |
 
 - **8 colors** and a size slider (1 to 24).
+- **Rectangle and Ellipse** can be an outline or a solid shape with its own fill color. The fill bucket recolors the inside or the edge, depending on where you click.
 - **Text format box**: select a text (or type one) and a small box appears above it with font family, size, bold, italic, underline, strikethrough, alignment and color. New texts start with the font and size you used last, even after you restart the app.
 - **Undo and redo** for everything, including fills and format changes.
 - **Zoom** with Ctrl + mouse wheel, or the Fit and 100% buttons.
@@ -109,11 +129,20 @@ Tools (press the letter to switch):
 - **New blank note** starts with an empty note. Choose its paper first: **Empty**, **Lines** (horizontal) or **Grid** (vertical and horizontal). The lines are very light (`#DDDDDD`), thin, and part of the saved picture.
 - **Open image...** opens a picture file in a new note.
 
+### Languages and tutorial
+
+- Goldfish Note speaks English, Thai, Japanese, Vietnamese, French, Spanish, German and Chinese (Simplified and Traditional). Pick one with the language button (EN, TH, ...) next to the version number. It is used after the app restarts.
+- A short tutorial opens the first time you start the app. Click the **?** button next to the version number to see it again.
+
 ### Updates
 
 Goldfish Note looks for a new version a few seconds after it starts, and when you click **Check for updates**. If there is one, an orange bar appears. You click **What's new**, then **Update now**. The setup is downloaded, checked with a SHA-256 code, installed quietly, and the app starts again. Nothing is installed without your click.
 
+On macOS, Goldfish Note does not check for updates yet. To update, download the newest `GoldfishNote-macOS-<version>.dmg` from this page and replace the app in Applications.
+
 ## Keyboard shortcuts
+
+### Windows
 
 | Keys | Action |
 | --- | --- |
@@ -127,19 +156,36 @@ Goldfish Note looks for a new version a few seconds after it starts, and when yo
 | Esc | Deselect |
 | Ctrl + mouse wheel | Zoom |
 
+### macOS
+
+| Keys | Action |
+| --- | --- |
+| Control+Shift+R | Stop a video recording (works from any program) |
+| Command+Z / Shift+Command+Z | Undo / redo |
+| Command+S | Save as PNG or JPG |
+| Command+C | Copy the note as a picture |
+| Command+V | Paste a picture or picture files |
+| Command+B / I / U | Bold / italic / underline for the selected text |
+| Delete | Delete the selected item |
+| Esc | Deselect |
+| Command + mouse wheel, or pinch | Zoom |
+
 ## Privacy
 
 - No account, no sign-in, no ads.
 - Your screenshots, videos and notes are never uploaded. They stay on your PC.
-- The only network use is the update check and the update download.
+- The only network use is the update check and the update download. The macOS version does not use the network at all.
 
 ## Where files are
 
 | What | Where |
 | --- | --- |
-| Videos | `Videos\GoldfishNote` |
-| Saved pictures | the folder you choose (the Save window starts in `Pictures\GoldfishNote`) |
-| Your last text font and size | `%APPDATA%\GoldfishNote\text-style.json` |
+| Videos (Windows) | `Videos\GoldfishNote` |
+| Videos (macOS) | `Movies/GoldfishNote` |
+| Saved pictures (Windows) | the folder you choose (the Save window starts in `Pictures\GoldfishNote`) |
+| Saved pictures (macOS) | the folder you choose (the Save window starts in `Pictures/GoldfishNote`) |
+| Your last text font and size (Windows) | `%APPDATA%\GoldfishNote\text-style.json` |
+| Your last text font and size, and the language (macOS) | the app preferences, `~/Library/Preferences/com.bluewindsolution.goldfishnote.plist` |
 
 ## Third-party software
 
@@ -152,6 +198,8 @@ Goldfish Note includes these programs:
 | .NET runtime | Running the app | MIT |
 
 FFmpeg is separate software with its own license. Its source code and license text are available from [ffmpeg.org](https://ffmpeg.org/download.html) and [gyan.dev](https://www.gyan.dev/ffmpeg/builds/).
+
+The macOS version contains no third-party software. It uses only frameworks that are part of macOS.
 
 ## About
 
