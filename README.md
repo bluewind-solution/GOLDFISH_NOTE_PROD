@@ -52,13 +52,7 @@ Goldfish Note takes screenshots, records screen video with sound, and gives you 
 </p>
 
 <p align="center"><sub>The editor opens after a capture, or with <b>New blank note</b>. Draw, write, add arrows and pictures, then <b>Copy</b> or <b>Save</b>.</sub></p>
-<p align="center">
-  <a href="assets/tutorial-screenshot.png"><img src="assets/tutorial-screenshot.png" alt="Tutorial page: take a screenshot in five steps" width="400"></a>
-  &nbsp;
-  <a href="assets/tutorial-video.png"><img src="assets/tutorial-video.png" alt="Tutorial page: record a video in five steps" width="400"></a>
-</p>
 
-<p align="center"><sub>The tutorial that opens the first time you start the app. Click a picture to enlarge it.</sub></p>
 ## Download
 
 Click the **Download for Windows** or **Download for macOS** link at the top of this page to get the current installer right away: `GoldfishNote-Setup-<version>.exe` for Windows, `GoldfishNote-macOS-<version>.dmg` for macOS. Release notes and older versions are on the **[Releases page](https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases)**.
