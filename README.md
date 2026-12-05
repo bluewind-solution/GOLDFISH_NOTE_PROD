@@ -28,7 +28,7 @@
 
 <p align="center">
   <code>GoldfishNote-macOS-1.0.1.dmg</code> &middot; 2.1 MB &middot; macOS 15 or newer, Intel and Apple silicon<br>
-  SHA-256: <code>02ac22e78da8f48223bd1c29be02093ca70fe0847b1f6e7659685248b2f48634</code><br>
+  SHA-256: <code>04d79da370d35cdec9820477a459bf62455e66b73eeb91b781baa6248d7cb4ab</code><br>
   Signed and notarized by Apple.
 </p>
 <!-- download-mac:end -->
