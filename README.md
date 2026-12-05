@@ -15,8 +15,8 @@
 </h2>
 
 <p align="center">
-  <code>GoldfishNote-Setup-1.0.1.exe</code> &middot; 103.5 MB &middot; Windows 10 / 11, 64-bit<br>
-  SHA-256: <code>3375cbafbeb6555d42d72c94f6a501f7cb9089127a9587598fdacef4c2ee2d08</code><br>
+  <code>GoldfishNote-Setup-1.0.1.exe</code> &middot; 103.6 MB &middot; Windows 10 / 11, 64-bit<br>
+  SHA-256: <code>594c62b63fca86f224d14835c86ed7556d31682811c2ad0ae4aec2d521d3f717</code><br>
   <a href="https://github.com/bluewind-solution/GOLDFISH_NOTE_PROD/releases">Release notes and older versions</a>
 </p>
 <!-- download:end -->
