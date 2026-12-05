@@ -48,6 +48,11 @@ Goldfish Note takes screenshots, records screen video with sound, and gives you 
 <p align="center"><sub>The start window (Windows). Pick <b>Screenshot</b> or <b>Video</b>, choose <b>Full screen</b>, <b>Region</b> or <b>Window</b>, then click the big button.</sub></p>
 
 <p align="center">
+  <img src="assets/screenshot-editor.png" alt="Goldfish Note editor with a blank note: pen, highlighter, eraser, fill, line, arrow, rectangle, ellipse and text tools, colors, Copy and Save" width="640">
+</p>
+
+<p align="center"><sub>The editor opens after a capture, or with <b>New blank note</b>. Draw, write, add arrows and pictures, then <b>Copy</b> or <b>Save</b>.</sub></p>
+<p align="center">
   <a href="assets/tutorial-screenshot.png"><img src="assets/tutorial-screenshot.png" alt="Tutorial page: take a screenshot in five steps" width="400"></a>
   &nbsp;
   <a href="assets/tutorial-video.png"><img src="assets/tutorial-video.png" alt="Tutorial page: record a video in five steps" width="400"></a>
